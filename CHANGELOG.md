@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [87797d6] - 2026-12-24 13:03:59 IST
+
+- **Progression**: `635fd5e` --> `96c1d12` --> `87797d6`
+- **Old Commit Hash**: `635fd5e` (changelog commit: `96c1d12`)
+- **New Commit Hash**: `87797d6`
+- **Timestamp (IST)**: `2026-12-24 13:03:59 IST`
+- **Commit Message**: `feat(app): wire bottom navigation, main app, and widget tests`
+
+### Progression Summary
+Created MainNavigationScreen with 4-tab bottom bar and live red low-stock count badge.
+Wired PantryStockManagerApp root with ChangeNotifierProvider and light/dark themes.
+Added 7 passing unit and widget tests covering low-stock rules, serialization, and forms.
+
+### Keylogger Report
+Local session logs exist under setup/keylogger/Windows/logs/ (2026-12-24__11-07-30.log, 814 B; 2026-12-24__12-00-34.log, 1187 B; 2026-12-24__13-00-00.log, 1 B).
+Session .log files remain local per .gitignore and are not committed to GitHub.
+Commit created from the verified Pantry Stock Manager workspace source files.
+
+---
+
 ## [635fd5e] - 2026-12-24 13:03:59 IST
 
 - **Progression**: `f511cd7` --> `abce0dc` --> `635fd5e`
