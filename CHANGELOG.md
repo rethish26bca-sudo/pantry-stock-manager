@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [feb307f] - 2026-12-24 13:03:51 IST
+
+- **Progression**: `f6df8ba` --> `9998d35` --> `feb307f`
+- **Old Commit Hash**: `f6df8ba` (changelog commit: `9998d35`)
+- **New Commit Hash**: `feb307f`
+- **Timestamp (IST)**: `2026-12-24 13:03:51 IST`
+- **Commit Message**: `feat(theme): add forest green color palette`
+
+### Progression Summary
+Created AppColors defining Forest Green primary and Light Green secondary palettes.
+Added light and dark neutral surface, border, and typography tokens.
+Defined semantic status colors, category accents, and hero/splash gradients.
+
+### Keylogger Report
+Local session logs exist under setup/keylogger/Windows/logs/ (2026-12-24__11-07-30.log, 814 B; 2026-12-24__12-00-34.log, 1187 B; 2026-12-24__13-00-00.log, 1 B).
+Session .log files remain local per .gitignore and are not committed to GitHub.
+Commit created from the verified Pantry Stock Manager workspace source files.
+
+---
+
 ## [f6df8ba] - 2026-12-24 13:03:51 IST
 
 - **Progression**: `a866608` --> `b609f6b` --> `f6df8ba`
