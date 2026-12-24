@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [1bf9c2c] - 2026-12-24 13:03:58 IST
+
+- **Progression**: `ea18110` --> `505cb04` --> `1bf9c2c`
+- **Old Commit Hash**: `ea18110` (changelog commit: `505cb04`)
+- **New Commit Hash**: `1bf9c2c`
+- **Timestamp (IST)**: `2026-12-24 13:03:58 IST`
+- **Commit Message**: `feat(screens): add ingredients screen with search and filters`
+
+### Progression Summary
+Implemented IngredientsScreen displaying all pantry items with pull-to-refresh.
+Added live search, All/In Stock/Low Stock chips, category filters, and sort menu.
+Wired edit, delete confirmation dialog, details sheet, and quick stock buttons.
+
+### Keylogger Report
+Local session logs exist under setup/keylogger/Windows/logs/ (2026-12-24__11-07-30.log, 814 B; 2026-12-24__12-00-34.log, 1187 B; 2026-12-24__13-00-00.log, 1 B).
+Session .log files remain local per .gitignore and are not committed to GitHub.
+Commit created from the verified Pantry Stock Manager workspace source files.
+
+---
+
 ## [ea18110] - 2026-12-24 13:03:57 IST
 
 - **Progression**: `ef331be` --> `849b015` --> `ea18110`
