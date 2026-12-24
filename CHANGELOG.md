@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [f511cd7] - 2026-12-24 13:03:58 IST
+
+- **Progression**: `1bf9c2c` --> `879cf38` --> `f511cd7`
+- **Old Commit Hash**: `1bf9c2c` (changelog commit: `879cf38`)
+- **New Commit Hash**: `f511cd7`
+- **Timestamp (IST)**: `2026-12-24 13:03:58 IST`
+- **Commit Message**: `feat(screens): add ingredient entry form with duplicate check`
+
+### Progression Summary
+Built reusable AddIngredientScreen supporting both creating and editing ingredients.
+Added validation for name, category, quantity, unit, min level, optional expiry, and notes.
+Implemented duplicate detection dialog offering to update existing stock quantity instead.
+
+### Keylogger Report
+Local session logs exist under setup/keylogger/Windows/logs/ (2026-12-24__11-07-30.log, 814 B; 2026-12-24__12-00-34.log, 1187 B; 2026-12-24__13-00-00.log, 1 B).
+Session .log files remain local per .gitignore and are not committed to GitHub.
+Commit created from the verified Pantry Stock Manager workspace source files.
+
+---
+
 ## [1bf9c2c] - 2026-12-24 13:03:58 IST
 
 - **Progression**: `ea18110` --> `505cb04` --> `1bf9c2c`
