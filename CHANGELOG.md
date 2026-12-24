@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [5985d8f] - 2026-12-24 13:03:52 IST
+
+- **Progression**: `feb307f` --> `12c560f` --> `5985d8f`
+- **Old Commit Hash**: `feb307f` (changelog commit: `12c560f`)
+- **New Commit Hash**: `5985d8f`
+- **Timestamp (IST)**: `2026-12-24 13:03:52 IST`
+- **Commit Message**: `feat(config): add categories, units, icons, and quantity helpers`
+
+### Progression Summary
+Created AppConstants with app metadata, SQLite database name, and schema version.
+Defined all 8 ingredient categories, 6 measurement units, and unit abbreviations.
+Added category icons, unit adjustment steps, and clean decimal quantity formatting.
+
+### Keylogger Report
+Local session logs exist under setup/keylogger/Windows/logs/ (2026-12-24__11-07-30.log, 814 B; 2026-12-24__12-00-34.log, 1187 B; 2026-12-24__13-00-00.log, 1 B).
+Session .log files remain local per .gitignore and are not committed to GitHub.
+Commit created from the verified Pantry Stock Manager workspace source files.
+
+---
+
 ## [feb307f] - 2026-12-24 13:03:51 IST
 
 - **Progression**: `f6df8ba` --> `9998d35` --> `feb307f`
