@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [4bf37b6] - 2026-12-24 13:03:54 IST
+
+- **Progression**: `9414e26` --> `9097bcf` --> `4bf37b6`
+- **Old Commit Hash**: `9414e26` (changelog commit: `9097bcf`)
+- **New Commit Hash**: `4bf37b6`
+- **Timestamp (IST)**: `2026-12-24 13:03:54 IST`
+- **Commit Message**: `feat(state): add ingredient provider for reactive inventory`
+
+### Progression Summary
+Implemented IngredientProvider using ChangeNotifier for live dashboard and list updates.
+Added instant search, category filter, stock status filter, and 4 sorting options.
+Persisted theme mode preferences using SharedPreferences and exposed CRUD wrappers.
+
+### Keylogger Report
+Local session logs exist under setup/keylogger/Windows/logs/ (2026-12-24__11-07-30.log, 814 B; 2026-12-24__12-00-34.log, 1187 B; 2026-12-24__13-00-00.log, 1 B).
+Session .log files remain local per .gitignore and are not committed to GitHub.
+Commit created from the verified Pantry Stock Manager workspace source files.
+
+---
+
 ## [9414e26] - 2026-12-24 13:03:53 IST
 
 - **Progression**: `56a06fe` --> `9f15ce1` --> `9414e26`
