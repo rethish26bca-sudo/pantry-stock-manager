@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [feb147c] - 2026-12-24 13:03:56 IST
+
+- **Progression**: `1719d61` --> `884821b` --> `feb147c`
+- **Old Commit Hash**: `1719d61` (changelog commit: `884821b`)
+- **New Commit Hash**: `feb147c`
+- **Timestamp (IST)**: `2026-12-24 13:03:56 IST`
+- **Commit Message**: `feat(ui): add detail bottom sheet and restock dialog`
+
+### Progression Summary
+Added IngredientDetailSheet displaying full metadata, timestamps, notes, and actions.
+Created RestockDialog with unit-based quick bump chips and Set above min shortcut.
+Included live status preview showing whether saved quantity restores IN STOCK status.
+
+### Keylogger Report
+Local session logs exist under setup/keylogger/Windows/logs/ (2026-12-24__11-07-30.log, 814 B; 2026-12-24__12-00-34.log, 1187 B; 2026-12-24__13-00-00.log, 1 B).
+Session .log files remain local per .gitignore and are not committed to GitHub.
+Commit created from the verified Pantry Stock Manager workspace source files.
+
+---
+
 ## [1719d61] - 2026-12-24 13:03:56 IST
 
 - **Progression**: `41c60c1` --> `cba7778` --> `1719d61`
