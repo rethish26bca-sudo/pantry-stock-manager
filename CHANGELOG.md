@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [56a06fe] - 2026-12-24 13:03:53 IST
+
+- **Progression**: `a7fb46f` --> `31618e5` --> `56a06fe`
+- **Old Commit Hash**: `a7fb46f` (changelog commit: `31618e5`)
+- **New Commit Hash**: `56a06fe`
+- **Timestamp (IST)**: `2026-12-24 13:03:53 IST`
+- **Commit Message**: `feat(model): add ingredient model with low-stock detection`
+
+### Progression Summary
+Created Ingredient data model storing ID, name, category, qty, unit, min level, expiry, and notes.
+Implemented automatic isLowStock, isOutOfStock, isExpiringSoon, and stockRatio getters.
+Added toMap, fromMap, JSON helpers, and copyWith for clean SQLite serialization.
+
+### Keylogger Report
+Local session logs exist under setup/keylogger/Windows/logs/ (2026-12-24__11-07-30.log, 814 B; 2026-12-24__12-00-34.log, 1187 B; 2026-12-24__13-00-00.log, 1 B).
+Session .log files remain local per .gitignore and are not committed to GitHub.
+Commit created from the verified Pantry Stock Manager workspace source files.
+
+---
+
 ## [a7fb46f] - 2026-12-24 13:03:52 IST
 
 - **Progression**: `5985d8f` --> `33559b2` --> `a7fb46f`
