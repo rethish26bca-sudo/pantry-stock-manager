@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [ef331be] - 2026-12-24 13:03:57 IST
+
+- **Progression**: `feb147c` --> `8b36e38` --> `ef331be`
+- **Old Commit Hash**: `feb147c` (changelog commit: `8b36e38`)
+- **New Commit Hash**: `ef331be`
+- **Timestamp (IST)**: `2026-12-24 13:03:57 IST`
+- **Commit Message**: `feat(screens): add animated forest green splash screen`
+
+### Progression Summary
+Built SplashScreen with Forest Green gradient, animated pantry icon, and food badges.
+Displayed Pantry Stock Manager title and Manage Your Pantry Smartly tagline.
+Triggered provider initialization and smooth fade transition to main navigation.
+
+### Keylogger Report
+Local session logs exist under setup/keylogger/Windows/logs/ (2026-12-24__11-07-30.log, 814 B; 2026-12-24__12-00-34.log, 1187 B; 2026-12-24__13-00-00.log, 1 B).
+Session .log files remain local per .gitignore and are not committed to GitHub.
+Commit created from the verified Pantry Stock Manager workspace source files.
+
+---
+
 ## [feb147c] - 2026-12-24 13:03:56 IST
 
 - **Progression**: `1719d61` --> `884821b` --> `feb147c`
