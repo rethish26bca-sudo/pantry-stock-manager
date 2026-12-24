@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [ea18110] - 2026-12-24 13:03:57 IST
+
+- **Progression**: `ef331be` --> `849b015` --> `ea18110`
+- **Old Commit Hash**: `ef331be` (changelog commit: `849b015`)
+- **New Commit Hash**: `ea18110`
+- **Timestamp (IST)**: `2026-12-24 13:03:57 IST`
+- **Commit Message**: `feat(screens): add home dashboard with live pantry overview`
+
+### Progression Summary
+Implemented HomeScreen with greeting hero card, Quick Add button, and search bar.
+Added live Total, Available, and Low Stock dashboard cards with tap-to-filter navigation.
+Included category shortcuts carousel, low-stock warnings list, and recently added items.
+
+### Keylogger Report
+Local session logs exist under setup/keylogger/Windows/logs/ (2026-12-24__11-07-30.log, 814 B; 2026-12-24__12-00-34.log, 1187 B; 2026-12-24__13-00-00.log, 1 B).
+Session .log files remain local per .gitignore and are not committed to GitHub.
+Commit created from the verified Pantry Stock Manager workspace source files.
+
+---
+
 ## [ef331be] - 2026-12-24 13:03:57 IST
 
 - **Progression**: `feb147c` --> `8b36e38` --> `ef331be`
